@@ -1,0 +1,177 @@
+name: syf_bd_app
+description: "Happy Birthday!"
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  audioplayers: ^6.0.0
+  confetti: ^0.8.0
+  media_kit: ^1.1.11
+  media_kit_video: ^2.0.1
+  media_kit_libs_windows_video: ^1.0.9
+  camera: ^0.10.5
+  camera_windows: ^0.2.1
+  screenshot: ^3.0.0
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+  window_manager: ^0.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^6.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  
+  assets:
+    - assets/Photo1.jpeg
+    - assets/Photo2.jpeg
+    - assets/Photo3.jpeg
+    - assets/Photo4.jpeg
+    - assets/Photo5.jpeg
+    - assets/Photo6.jpeg
+    - assets/Photo7.jpeg
+    - assets/Photo8.jpeg
+    - assets/Video1.mp4
+    - assets/Photo9.jpeg
+    - assets/Photo10.PNG
+    - assets/Photo11.jpeg
+    - assets/Photo12.jpeg
+    - assets/Photo13.jpeg
+    - assets/Photo14.jpeg
+    - assets/Photo15.jpeg
+    - assets/Photo16.jpeg
+    - assets/Photo17.jpeg
+    - assets/Photo18.PNG
+    - assets/Photo19.PNG
+    - assets/Photo20.PNG
+    - assets/Photo21.PNG
+    - assets/Photo22.PNG
+    - assets/Photo23.PNG
+    - assets/Photo24.PNG
+    - assets/Photo25.PNG
+    - assets/Photo26.jpeg
+    - assets/Photo27.PNG
+    - assets/Photo28.PNG
+    - assets/Photo29.PNG
+    - assets/Photo30.jpeg
+    - assets/Photo31.PNG
+    - assets/Photo33.PNG
+    - assets/Photo34.PNG
+    - assets/Photo35.jpeg
+    - assets/Photo36.jpeg
+    - assets/Photo37.jpeg
+    - assets/Photo38.PNG
+    - assets/Photo39.PNG
+    - assets/Photo40.PNG
+    - assets/Photo41.jpeg
+    - assets/Photo42.PNG
+    - assets/Photo43.PNG
+    - assets/Photo44.jpeg
+    - assets/Photo45.PNG
+    - assets/Photo46.PNG
+    - assets/Photo48.jpeg
+    - assets/Photo49.jpeg
+    - assets/Photo50.PNG
+    - assets/Photo51.jpeg
+    - assets/Photo52.jpeg
+    - assets/Photo53.jpeg
+    - assets/Photo54.jpeg
+    - assets/Photo55.jpeg
+    - assets/Photo56.jpeg
+    - assets/Photo57.jpeg
+    - assets/Photo58.jpeg
+    - assets/Photo59.jpeg
+    - assets/Photo60.jpeg
+    - assets/Photo61.jpeg
+    - assets/Photo62.jpeg
+    - assets/Photo64.PNG
+    - assets/Photo65.jpeg
+    - assets/Photo66.PNG
+    - assets/Photo67.jpeg
+    - assets/Photo68.jpeg
+    - assets/Photo69.jpeg
+
+    - assets/Video2.mp4
+    - assets/Video3.mp4
+
+    - assets/confetti.mp3
+    - assets/shutter.mp3
+
+    - assets/Photo70.PNG
+    - assets/Photo71.jpeg
+    - assets/Photo72.jpeg
+    - assets/Photo73.jpeg
+
+    - assets/22.flac
+    - assets/SN.flac
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
